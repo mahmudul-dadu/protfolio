@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.body_col{
+    background-color: rgb(40, 44, 51);
+}
+
+.nav_col{
+    color: #C778DD
+}

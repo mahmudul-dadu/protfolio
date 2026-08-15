@@ -43,7 +43,7 @@
     color: rgb(207, 198, 198);
     
 }
-.navber, .banner, .banner_quote{
+.navber, .banner, .banner_quote, .main_project, .project_Card{
     width: 70%;
     margin: 0 auto;
 
@@ -203,7 +203,7 @@
 .banner_quote h3{
     font-size: 1.5rem;
     color: rgb(255, 255, 255);
-    border : 1px solid rgb(255, 255, 255);
+    border : 1px solid rgb(171,178,191);
     padding: 20px;
     /* align-self: baseline; */
     
@@ -211,12 +211,100 @@
 .banner_quote h4{
     font-size: 1.4rem;
     color: rgb(255, 255, 255);
-    border : 1px solid rgb(255, 255, 255);
+    border : 1px solid rgb(171,178,191);
     padding: 20px;
     display: inline-block;
 }
 
 
+
+/* Main projects */
+.main_project{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.main_project h2 span{
+    color: rgb(247, 84, 239);
+}
+
+.main_project h2{
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+}
+.project_title{
+    display:flex;
+    align-items: center;
+    gap: 10px;
+    width: 80%;
+}
+.project_line{
+    width: 60%;
+    height :  2px;
+    background-color: rgb(247, 84, 239);
+}
+.main_project a{
+    color:aliceblue;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+.main_project a:hover{
+    color: blueviolet;
+    transition: 0.5s;
+}
+
+
+/* card section */
+.project_Card{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    
+    
+}
+.card_container{
+    border: 1px solid white;
+}
+.card_container h4{
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+
+}
+.heading_details{
+    color: rgba(246, 244, 246, 0.353);
+    margin-left: 10px;
+}
+
+.card_img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    display: block;
+    object-fit: cover;
+}
+.card_details{
+    font-size: large;
+    border-top: 1px solid white;
+
+    /* margin-top: 10px; */
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgb(255, 255, 255);
+    padding: 10px;
+    color: rgba(246, 244, 246, 0.353);
+    
+}
+
+.card_btn{
+    border: 1px solid rgba(246, 244, 246, 0.353);
+    padding: 5px;
+    margin-left: 5px;
+    margin-top: 10px;
+}
 
 
 

@@ -256,15 +256,17 @@
 
 
 /* card section */
-.project_Card{
-    display: flex;
-    justify-content: space-between;
+.project_Card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px; 
     margin-top: 50px;
-    
-    
 }
-.card_container{
+.card_container {
     border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
 }
 .card_container h4{
     color: white;
@@ -278,6 +280,7 @@
 .heading_details{
     color: rgba(246, 244, 246, 0.353);
     margin-left: 10px;
+    
 }
 
 .card_img{
@@ -298,12 +301,28 @@
     color: rgba(246, 244, 246, 0.353);
     
 }
+.btn{
+    margin-top: auto;
+    /* padding-top: 15px; */
+    margin-left: 10px;
+    display: flex;
+    
 
-.card_btn{
+}
+.card_btn {
     border: 1px solid rgba(246, 244, 246, 0.353);
-    padding: 5px;
-    margin-left: 5px;
-    margin-top: 10px;
+    padding: 6px 12px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+.card_btn:hover {
+    color: rgb(247, 84, 239);;
+    border: 1px solid rgb(247, 84, 239);;
+    transition: 0.5s;
+    font-weight: 800;
 }
 
 

@@ -497,16 +497,13 @@
     border: 1px solid rgb(247, 84, 239);
     transition: 0.44s;
 }
-.about_me_profile{
 
-
-}
 .logo_top{
     position: absolute;
     bottom: 10px;
     right: 00px;
-    width: 80px;
-    z-index: -1;
+    width: 100px;
+    z-index: 1;
 
 }
 .logo_bottom{
@@ -519,12 +516,139 @@
 
 
 /* contacts */
-.contacts{
+
+.main_contacts{
+    /* margin-bottom: 50px; */
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    /* position: relative; */
+    margin-bottom: 50px;
+
     
+}
+.main_contacts p{
+    margin-top: 20px;
+    color: #abb2bfb6;
+    line-height: 26px;
+    font-size: 1rem;
+}
+.contacts {
+    
+    display: inline-block;
+    width: fit-content;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.977);
+    margin-top: 50px;
+    border: 1px solid rgb(255, 255, 255);
+}
+.contact_box{
+    margin-top: 50px;
+}
+.contacts a{
+    text-decoration: dotted;
+    color: rgba(255, 255, 255, 0.977);
+;
+}
+.contacts:hover{
+    color: rgb(247, 84, 239);
+    border: 1px solid rgb(247, 84, 239);
+    transition: 0.44s;
+}
+
+.contact_card_item {
+    border: 1px solid #4C566A; /* পাতলা ধূসর বর্ডার */
+    background-color: transparent;
+}
+.contact_card_item h4 {
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 8px 10px;
+    border-bottom: 1px solid #4C566A;
+    margin: 0;
+}
+
+.contact_card_item a {
+    color: #ABB2BF;
+    font-size: 0.9rem;
+    padding: 8px 10px;
+    margin: 0;
+    line-height: 1.6;
+    letter-spacing: 5px;
+}
+.contact_card_item a:hover {
+    color: rgb(247, 84, 239);
+    border: 1px solid rgb(247, 84, 239);
+    transition: 0.44s;
 }
 
 
+.contact_card_content{
+    display: flex;
+    flex-direction: column;
+}
 
+/* footer */
+.main_footer{
+    /* margin-top: 50px; */
+    border-top: 1px solid white;
+    /* margin-bottom: 50px; */
+
+}
+.footer{
+    margin-top: 50px;
+    width: 70%;
+    /* margin: 0 auto; */
+    margin: 50px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+
+    
+
+}
+.footer_flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.footer_mail a{
+    color: #ABB2BF;
+    font-size: 0.9rem;
+    padding: 8px 10px;
+    margin: 0;
+    line-height: 1.6;
+    letter-spacing: 5px;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.footer_mail a:hover {
+    color: rgb(247, 84, 239);
+    border: 1px solid rgb(247, 84, 239);
+    transition: 0.44s;
+}
+.footer_icon{
+    /* left: 20px; */
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+.footer_h3{
+    color: white;
+    letter-spacing: 5px;
+}
+.copyright{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    color: #828da3;
+    text-align: center;
+}
 
 /* Responsive */
 /* Responsive navber */
